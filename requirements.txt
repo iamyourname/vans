@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pyjwt
+passlib[bcrypt]
+pydantic
+python-dotenv
+pynacl
+qrcode[pil]
+Pillow
+sqlalchemy
+databases
+aiosqlite           # или asyncpg для Postgres
+python-multipart    # если будете принимать файлы
